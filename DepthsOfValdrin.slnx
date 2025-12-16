@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="DepthsOfValdrin.vcxproj" Id="5a1bc8df-0952-4d50-a77b-8e253bff1143" />
+</Solution>
